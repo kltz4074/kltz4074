@@ -31,11 +31,6 @@
 
 ---
 
-<h3> </h3>
-    <a href="https://awesome-github-stats.azurewebsites.net/index.html??cardType=github&theme=github-dark&preferLogin=false">    <img  alt="kltz4074's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/kltz4074?cardType=github&theme=github-dark&preferLogin=false" /></a> 
-    
----
-
 <h3 align="center">📚 Languages & Tools I Have Placed My Hands On</h3>
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,c,cpp,cs,blender,docker,godot,unity,arch" /><br>
